@@ -1,12 +1,6 @@
 ## Awesome LLM/MLLM Hallucinations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-<img src="./images/overview.png" width="96%" height="96%">
-
 This is the repository of **Hallucinations in LLM/MLLM: A Survey**, a systematic survey of studies focusing on hallucinations in large language models (LLMs) and multimodal large language models (MLLMs) across various tasks such as NLG, V2T, and more. For details, please refer to:
-
-**Vision-Language Models for Vision Tasks: A Survey**  [[Paper](https://arxiv.org/abs/2304.00685)]
-
-*IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2024*
  
 *Feel free to pull requests or contact us if you find any related papers that are not included here.*
 
