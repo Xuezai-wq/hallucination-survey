@@ -49,6 +49,7 @@ Last update on 2024/08/31
 * [ACL 2024] Unified Hallucination Detection for Multimodal Large Language Models [[Paper](https://aclanthology.org/2024.acl-long.178.pdf)][[Code](https://www.zjukg.org/project/EasyDetect/)]
 * [arXiv 2024] Redefining ”Hallucination” in LLMs: Towards a psychology-informed framework for mitigating misinformation [[Paper](https://arxiv.org/pdf/2402.01769)]
 * [arXiv 2024] Sora Detector: A Unified Hallucination Detection for Large Text-to-Video Models [[Paper](https://arxiv.org/pdf/2405.04180)][[Code](https://github.com/TruthAI-Lab/SoraDetector)]
+* [COLM 2024] Fakes of Varying Shades: How Warning Affects Human Perception and Engagement Regarding LLM Hallucinations [[Paper](https://arxiv.org/pdf/2404.03745)][[Code](https://github.com/MahjabinNahar/fakes-of-varying-shades-survey-materials)]
 
 
 
