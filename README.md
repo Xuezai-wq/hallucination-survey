@@ -52,20 +52,45 @@ Last update on 2024/08/31
 * [COLM 2024] Fakes of Varying Shades: How Warning Affects Human Perception and Engagement Regarding LLM Hallucinations [[Paper](https://arxiv.org/pdf/2404.03745)][[Code](https://github.com/MahjabinNahar/fakes-of-varying-shades-survey-materials)]
 
 
+#### Introduction
+- the definition of hallucination in natural language generation (NLG)
+- the definition and extend of hallucination in non-text modalities (images, audio, video)
+- the importance and impact of hallucination in real world application
+- current challenges in the field of hallucination, and the limitations of the current survey
+- research background and motivation
+- the contribution of this survey
+ - provide a comprehensive review and include the most extensive investigation to date
+ - propose a new taxonomy of hallucination
+ - systemly summarize the hallucination in multimodal large language model and the development trend
+ - systemly summarize the hallucination in specific tasks and scenarios
+ - the difference and boundary between hallucination and mistake of LLM/MLLM
 
-#### VLM Knowledge Distillation for Detection
+#### The hallucination in LLM
+- the definition and classification of hallucinations
 
+#### The hallucination in MLLM
 
-#### VLM Knowledge Distillation for Segmentation
+#### Analysis of the causes of hallucinations
 
+#### Detection methods of hallucination
 
-#### VLM Knowledge Distillation for Other Vision Tasks
+#### Evaluation methods of hallucination
+
+#### Alleviation methods of hallucination
+
+#### Hallucination in specific tasks and scenes
+
+#### Hallucination in specific tasks and scenes
+
+#### Future research directions and unresolved issues
+
+#### Conclusion
 
 
 
 ## Abstract
 
-Most visual recognition studies rely heavily on crowd-labelled data in deep neural networks (DNNs) training, and they usually train a DNN for each single visual recognition task, leading to a laborious and time-consuming visual recognition paradigm. To address the two challenges, Vision Language Models (VLMs) have been intensively investigated recently, which learns rich vision-language correlation from web-scale image-text pairs that are almost infinitely available on the Internet and enables zero-shot predictions on various visual recognition tasks with a single VLM. This paper provides a systematic review of visual language models for various visual recognition tasks, including: (1) the background that introduces the development of visual recognition paradigms; (2) the foundations of VLM that summarize the widely-adopted network architectures, pre-training objectives, and downstream tasks; (3) the widely adopted datasets in VLM pre-training and evaluations; (4) the review and categorization of existing VLM pre-training methods, VLM transfer learning methods, and VLM knowledge distillation methods; (5) the benchmarking, analysis and discussion of the reviewed methods; (6) several research challenges and potential research directions that could be pursued in the future VLM studies for visual recognition.
+
 
 ## Citation
 If you find our work useful in your research, please consider citing:
@@ -113,36 +138,6 @@ If you find our work useful in your research, please consider citing:
 |MNIST|1998|10|60,000|10,000|Accuracy|[Project](http://yann.lecun.com/exdb/mnist/)|
 |Caltech-101|2004|102|3,060|6,085|Mean Per Class|[Project](https://data.caltech.edu/records/mzrjq-6wc02)|
 
-
-#### Image-Text Retrieval
-
-| Dataset                                             |  Year  | Classes | Training | Testing |Evaluation Metric| Project|                                  
-|-----------------------------------------------------|:------:|:-------:|:--------:|:-------:|:------:|:-----------:|
-|Flickr30k|2014|-|31,783|-|Recall|[Project](https://shannon.cs.illinois.edu/DenotationGraph/)
-|COCO Caption|2015|-|82,783|5,000|Recall|[Project](https://github.com/tylin/coco-caption)
-
-
-#### Action Recognition
-
-| Dataset                                             |  Year  | Classes | Training | Testing |Evaluation Metric| Project|                                  
-|-----------------------------------------------------|:------:|:-------:|:--------:|:-------:|:------:|:-----------:|
-|UCF101|2012|101|9,537|1,794|Accuracy|[Project](https://www.crcv.ucf.edu/data/UCF101.php)|
-|Kinetics700|2019|700|494,801|31,669|Mean (top1, top5)|[Project](https://www.deepmind.com/open-source/kinetics)|
-
-#### Object Detection
-
-| Dataset                                             |  Year  | Classes | Training | Testing |Evaluation Metric| Project|                                  
-|-----------------------------------------------------|:------:|:-------:|:--------:|:-------:|:------:|:-----------:|
-|COCO 2014 Detection|2014|80|83,000|41,000|Box mAP|[Project](https://www.kaggle.com/datasets/jeffaudi/coco-2014-dataset-for-yolov3)|
-|COCO 2017 Detection|2017|80|118,000|5,000|Box mAP|[Project](https://www.kaggle.com/datasets/awsaf49/coco-2017-dataset)|
-
-#### Semantic Segmentation
-
-| Dataset                                             |  Year  | Classes | Training | Testing |Evaluation Metric| Project|                                  
-|-----------------------------------------------------|:------:|:-------:|:--------:|:-------:|:------:|:-----------:|
-|PASCAL VOC 2012|2012|20|1,464|1,449|mIoU|[Project](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/)|
-|PASCAL Content|2014|459|4,998|5,105|mIoU|[Project](https://www.cs.stanford.edu/~roozbeh/pascal-context/)|
-
 ## Vision-Language Pre-training Methods
 
 ### Pre-training with Contrastive Objective
@@ -151,91 +146,5 @@ If you find our work useful in your research, please consider citing:
 |---------------------------------------------------|:-------------:|:------------:|
 |[CLIP: Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020.pdf)|ICML 2021|[Code](https://github.com/openai/CLIP)|
 |[ALIGN: Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision](https://arxiv.org/pdf/2102.05918.pdf)|ICML 2021|-|
-
-
-### Pre-training with Generative Objective
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[FLAVA: A Foundational Language And Vision Alignment Model](https://arxiv.org/abs/2112.04482)|CVPR 2022|[Code](https://github.com/facebookresearch/multimodal/tree/main/examples/flava)|
-|[CoCa: Contrastive Captioners are Image-Text Foundation Models](https://arxiv.org/abs/2205.01917)|arXiv 2022|[Code](https://github.com/lucidrains/CoCa-pytorch)|
-
-
-### Pre-training with Alignment Objective
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[GLIP: Grounded Language-Image Pre-training](https://arxiv.org/abs/2112.03857)|CVPR 2022|[Code](https://github.com/microsoft/GLIP)|
-|[DetCLIP: Dictionary-Enriched Visual-Concept Paralleled Pre-training for Open-world Detection](https://arxiv.org/abs/2209.09407)|NeurIPS 2022|-|
-
-## Vision-Language Model Transfer Learning Methods
-
-### Transfer with Prompt Tuning
-
-#### Transfer with Text Prompt Tuning
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[CoOp: Learning to Prompt for Vision-Language Models](https://arxiv.org/abs/2109.01134)|IJCV 2022|[Code](https://github.com/KaiyangZhou/CoOp)|
-|[CoCoOp: Conditional Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2203.05557)|CVPR 2022|[Code](https://github.com/KaiyangZhou/CoOp)|
-
-
-#### Transfer with Visual Prompt Tuning
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[Exploring Visual Prompts for Adapting Large-Scale Models](https://arxiv.org/abs/2203.17274)|arXiv 2022|[Code](https://github.com/hjbahng/visual_prompting)|
-|[Retrieval-Enhanced Visual Prompt Learning for Few-shot Classification](https://arxiv.org/abs/2306.02243)|arXiv 2023|-|
-
-
-#### Transfer with Text and Visual Prompt Tuning
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[UPT: Unified Vision and Language Prompt Learning](https://arxiv.org/abs/2210.07225)|arXiv 2022|[Code](https://github.com/yuhangzang/upt)|
-
-
-### Transfer with Feature Adapter
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[Clip-Adapter: Better Vision-Language Models with Feature Adapters](https://arxiv.org/abs/2110.04544)|arXiv 2021|[Code](https://github.com/gaopengcuhk/CLIP-Adapter)|
-|[Tip-Adapte: Training-free Adaption of CLIP for Few-shot Classification](https://arxiv.org/abs/2207.09519)|ECCV 2022|[Code](https://github.com/gaopengcuhk/Tip-Adapter)|
-
-
-### Transfer with Other Methods
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[VT-Clip: Enhancing Vision-Language Models with Visual-guided Texts](https://arxiv.org/abs/2112.02399)|arXiv 2021|-|
-|[Wise-FT: Robust fine-tuning of zero-shot models](https://arxiv.org/abs/2109.01903)|CVPR 2022|[Code](https://github.com/mlfoundations/wise-ft)|
-
-
-
-## Vision-Language Model Knowledge Distillation Methods
-
-### Knowledge Distillation for Object Detection
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[ViLD: Open-vocabulary Object Detection via Vision and Language Knowledge Distillation](https://arxiv.org/abs/2104.13921)|ICLR 2022|[Code](https://github.com/tensorflow/tpu/tree/master/models/official/detection/projects/vild)|
-
-
-
-### Knowledge Distillation for Semantic Segmentation
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[SSIW: Semantic Segmentation In-the-Wild Without Seeing Any Segmentation Examples](https://arxiv.org/abs/2112.03185)|arXiv 2021|-|
-|[ReCo: Retrieve and Co-segment for Zero-shot Transfer](https://arxiv.org/abs/2206.07045)|NeurIPS 2022|[Code](https://github.com/NoelShin/reco)|
-
-
-### Knowledge Distillation for Other Tasks
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[Controlling Vision-Language Models for Universal Image Restoration](https://arxiv.org/abs/2310.01018)|arXiv 2023|[Code](https://github.com/Algolzw/daclip-uir)|
-
-
-
 
 
