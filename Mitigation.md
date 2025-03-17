@@ -15,19 +15,16 @@ DPO: Direct Preference Optimization
 - **Data**
   - Bias Mitigation
   - Annotation Enrichment
-  - Data Filtering and Cleansing
+  - Data Filtering
   - **RAG**: [Paper](https://arxiv.org/pdf/2312.10997)
 - **Model**
   - Vision Encoder
     - Scaling-up Resolution
     - Perceptual Enhancement
   - Connection Module
-  - LLM
-    - Decoding
-    - **Alignment**: [Paper](https://arxiv.org/pdf/2407.16216)
+  - LLM Editing
 - **Training**
-  - Supervision
-    - SFT
+  - SFT
   - DPO
   - Reinforcement Learning
     - Automatic Metric-based Optimization
@@ -36,12 +33,9 @@ DPO: Direct Preference Optimization
 - **Inference**
   - Generation Intervention
     - Decoding
-      - Factuality Enhanced Decoding
-      - Faithfulness Enhanced Decoding
     - **CoT**: [Paper](https://arxiv.org/pdf/2409.12183)
-    - External Knowledge - 1
   - Post-hoc Correction / Post-processing
-    - External Knowledge - 2
+  - External Knowledge
 
 ## Questions
 
