@@ -1,6 +1,9 @@
 ## Awesome LLM/MLLM Hallucinations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-This is the repository of **Hallucinations in LLM/MLLM: A Survey**, a systematic survey of studies focusing on hallucinations in large language models (LLMs) and multimodal large language models (MLLMs) across various tasks such as NLG, V2T, and more. For details, please refer to:
+[![Papers](https://img.shields.io/badge/Papers-450%2B-green)]()
+[![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.5731427-blue)](https://dx.doi.org/10.2139/ssrn.5731427)
+
+This is the repository of **Rethinking Hallucinations in LLMs, VLMs, and MLLMs: A Cognitive-Inspired Taxonomy and Survey**, a systematic survey of studies focusing on hallucinations in large language models (LLMs), vision-language models (VLMs), and multimodal large language models (MLLMs) across various modalities, causes, and mitigation strategies from an interdisciplinary and cognitive perspective.
  
 *Feel free to pull requests or contact us if you find any related papers that are not included here.*
 
