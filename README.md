@@ -1,154 +1,34 @@
-## Awesome LLM/MLLM Hallucinations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Rethinking Hallucinations in LLMs, VLMs, and MLLMs: A Cognitive-Inspired Taxonomy and Survey
 
-[![Papers](https://img.shields.io/badge/Papers-450%2B-green)]()
 [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.5731427-blue)](https://dx.doi.org/10.2139/ssrn.5731427)
 
-This is the repository of **Rethinking Hallucinations in LLMs, VLMs, and MLLMs: A Cognitive-Inspired Taxonomy and Survey**, a systematic survey of studies focusing on hallucinations in large language models (LLMs), vision-language models (VLMs), and multimodal large language models (MLLMs) across various modalities, causes, and mitigation strategies from an interdisciplinary and cognitive perspective.
- 
-*Feel free to pull requests or contact us if you find any related papers that are not included here.*
+This repository accompanies the paper of the same name, a **structured narrative review** of hallucination in large language models (LLMs), vision-language models (VLMs), and multimodal large language models (MLLMs).
 
-The process to submit a pull request is as follows:
-- a. Fork the project into your own repository.
-- b. Add the Title, Paper link, Conference, Project/Code link in `README.md` using the following format:
-```
-  |[Title](Paper Link)|Conference|[Code/Project](Code/Project link)|
-```
-- c. Submit the pull request to this branch.
+**Last update:** 2026/12/29
 
-## 🔥 News
-Last update on 2024/08/31
+## Files for the revised manuscript
 
-#### Survey
-* [ACM Computing Surveys 2023] Survey of Hallucination in Natural Language Generation [[Paper](https://arxiv.org/pdf/2202.03629)]
-* [arXiv 2023] A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions [[Paper](https://arxiv.org/pdf/2311.05232)][[Code](https://github.com/LuckyyySTA/Awesome-LLM-hallucination)]
-* [arXiv 2023] Siren's song in the AI ocean: a survey on hallucination in large language models [[Paper](https://arxiv.org/pdf/2309.01219)][[Code](https://github.com/HillZhang1999/llm-hallucination-survey)]
-* [arXiv 2024] Hallucination of Multimodal Large Language Models: A Survey [[Paper](https://arxiv.org/pdf/2404.18930)][[Code](https://github.com/showlab/Awesome-MLLM-Hallucination)]
-* [arXiv 2024] A Survey on Hallucination in Large Vision-Language Models [[Paper](https://arxiv.org/pdf/2402.00253)][[Code](https://github.com/lhanchao777/LVLM-Hallucinations-Survey)]
-* [arXiv 2024] A Survey of Hallucination in “Large” Foundation Models [[Paper](https://arxiv.org/pdf/2309.05922)]
-* [arXiv 2024] A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models [[Paper](https://arxiv.org/pdf/2401.01313)]
-* [arXiv 2024] Can We Catch the Elephant? A Survey of the Evolvement of Hallucination Evaluation on Natural Language Generatione [[Paper](https://arxiv.org/pdf/2404.12041)]
-* [arXiv 2023] Cognitive Mirage: A Review of Hallucinations in Large Language Models [[Paper](https://arxiv.org/pdf/2309.06794)][[Code](https://github.com/hongbinye/Cognitive-Mirage-Hallucinations-in-LLMs)]
-* [arXiv 2024] LightHouse: A Survey of AGI Hallucination [[Paper](https://arxiv.org/pdf/2401.06792)][[Code](https://github.com/ZurichRain/AGI-Hallucination)]
-* [arXiv 2024] Hallucination Detection in Machine Generated Text: A Survey [[Paper](https://www.cfilt.iitb.ac.in/resources/surveys/2024/survey_ashita_hallucination_detection_in_machine_generated_text_2024.pdf)]
-* [arXiv 2024] Hallucination Detection in Foundation Models for Decision-Making: A Flexible Definition and Review of the State of the Art [[Paper](https://arxiv.org/pdf/2403.16527)][[Code](https://github.com/ZurichRain/AGI-Hallucination)]
-* [arXiv 2024] “Confidently Nonsensical?”: A Critical Survey on the Perspectives and Challenges of ‘Hallucinations’ in NLP [[Paper](https://arxiv.org/pdf/2404.07461)]
-* [arXiv 2024] Hallucination Detection and Hallucination Mitigation: An Investigation [[Paper](https://arxiv.org/pdf/2401.08358)]
-* [arXiv 2024] Mitigating Multilingual Hallucination in Large Vision-Language Models [[Paper](https://arxiv.org/pdf/2408.00550)][[Code](https://github.com/ssmisya/MHR)]
-* [arXiv 2024] MEASURING AND MITIGATING HALLUCINATIONS IN LARGE LANGUAGE MODELS: A MULTIFACETED APPROACH [[Paper](https://amatria.in/blog/images/Mitigating_Hallucinations.pdf)]
-* [arXiv 2024] Unveiling Hallucination in Text, Image, Video, and Audio Foundation Models: A Comprehensive Survey [[Paper](https://arxiv.org/pdf/2405.09589)]
-* [ACL 2024] The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models [[Paper](https://aclanthology.org/2024.acl-long.586.pdf)][[Code](https://github.com/RUCAIBox/HaluEval-2.0)]
-* [Interspeech2024] Understanding Sounds, Missing the Questions: The Challenge of Object Hallucination in Large Audio-Language Models [[Paper](https://arxiv.org/pdf/2406.08402)][[Code](https://github.com/kuan2jiu99/audio-hallucination)]
-* [arXiv 2024] A Survey on Large Language Model Hallucination via a Creativity Perspective [[Paper](https://arxiv.org/pdf/2402.06647)]
+| File | Content | Used in |
+|---|---|---|
+| [`data/corpus_groups.csv`](data/corpus_groups.csv) | Every bibliography entry with its reference key, corpus group, modality (core studies), year, preprint status, and venue or source | Section 2.4 |
 
+## Corpus at a glance
 
-#### Insight
-* [Unknown] Assessing Audio Hallucination in Large Multimodal Models [[Paper](https://osf.io/f8ra7/download)]
-* [arXiv 2024] Hallucination is Inevitable: An Innate Limitation of Large Language Models [[Paper](https://arxiv.org/pdf/2401.11817)]
-* [ACL 2024] Investigating and Mitigating the Multimodal Hallucination Snowballing in Large Vision-Language Models [[Paper](https://aclanthology.org/2024.acl-long.648.pdf)][[Code](https://github.com/whongzhong/MMHalSnowball)]
-* [arXiv 2023] Alleviating Hallucinations of Large Language Models through Induced Hallucinations [[Paper](https://arxiv.org/pdf/2312.15710)][[Code](https://github.com/hillzhang1999/ICD)]
-* [arXiv 2024] Exploring and Evaluating Hallucinations in LLM-Powered Code Generatio [[Paper](https://arxiv.org/pdf/2404.00971)]
-* [NAACL 2024] Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey [[Paper](https://aclanthology.org/2024.naacl-long.219.pdf)]
-* [arXiv 2024] VideoHallucer: Evaluating Intrinsic and Extrinsic Hallucinations in Large Video-Language Models [[Paper](https://arxiv.org/pdf/2406.16338)][[Code](https://videohallucer.github.io/)]
-* [ACL 2024] Unified Hallucination Detection for Multimodal Large Language Models [[Paper](https://aclanthology.org/2024.acl-long.178.pdf)][[Code](https://www.zjukg.org/project/EasyDetect/)]
-* [arXiv 2024] Redefining ”Hallucination” in LLMs: Towards a psychology-informed framework for mitigating misinformation [[Paper](https://arxiv.org/pdf/2402.01769)]
-* [arXiv 2024] Sora Detector: A Unified Hallucination Detection for Large Text-to-Video Models [[Paper](https://arxiv.org/pdf/2405.04180)][[Code](https://github.com/TruthAI-Lab/SoraDetector)]
-* [COLM 2024] Fakes of Varying Shades: How Warning Affects Human Perception and Engagement Regarding LLM Hallucinations [[Paper](https://arxiv.org/pdf/2404.03745)][[Code](https://github.com/MahjabinNahar/fakes-of-varying-shades-survey-materials)]
+| Group | Entries |
+|---|---:|
+| Core primary studies | 279 |
+| Prior surveys | 15 |
+| Supporting works | 168 |
+| Cognitive-science works | 44 |
+| **Total** | **506** |
 
+Core studies by richest input modality: 170 text, 79 image, 18 video, 6 audio, 6 omni-modal.
 
-### Paper Structure
-#### Introduction
-- the definition of hallucination in natural language generation (NLG)
-- the definition and extend of hallucination in non-text modalities (images, audio, video)
-- the importance and impact of hallucination in real world application
-- current challenges in the field of hallucination, and the limitations of the current survey
-- research background and motivation
-- the contribution of this survey
- - provide a comprehensive review and include the most extensive investigation to date
- - propose a new taxonomy of hallucination
- - systemly summarize the hallucination in multimodal large language model and the development trend
- - systemly summarize the hallucination in specific tasks and scenarios
- - the difference and boundary between hallucination and mistake of LLM/MLLM
+## Search-query templates
 
-#### The hallucination in LLM
-- the definition and classification of hallucinations
+Queries combined one term from each of groups A and B; group C was added when targeting a specific section. The templates apply to the technical corpus, not to the cognitive-science literature.
 
-#### The hallucination in MLLM
-
-#### Analysis of the causes of hallucinations
-
-#### Detection methods of hallucination
-
-#### Evaluation methods of hallucination
-
-#### Alleviation methods of hallucination
-
-#### Hallucination in specific tasks and scenes
-
-#### Hallucination in specific tasks and scenes
-
-#### Future research directions and unresolved issues
-
-#### Conclusion
-
-
-
-## Abstract
-
-
-
-## Citation
-If you find our work useful in your research, please consider citing:
-```
-(TBD)
-```
-
-## Menu
-- [Datasets](#datasets)
-  - [Datasets for VLM Pre-training](#datasets-for-vlm-pre-training)
-  - [Datasets for VLM Evaluation](#datasets-for-vlm-evaluation)
-- [Vision-Language Pre-training Methods](#vision-language-pre-training-methods)
-  - [Pre-training with Contrastive Objective](#pre-training-with-contrastive-objective)
-  - [Pre-training with Generative Objective](#pre-training-with-generative-objective)
-  - [Pre-training with Alignment Objective](#pre-training-with-alignment-objective)
-- [Vision-Language Model Transfer Learning Methods](#vision-language-model-transfer-learning-methods)
-  - [Transfer with Prompt Tuning](#transfer-with-prompt-tuning)
-    - [Transfer with Text Prompt Tuning](#transfer-with-text-prompt-tuning)
-    - [Transfer with Visual Prompt Tuning](#transfer-with-visual-prompt-tuning)
-    - [Transfer with Text and Visual Prompt Tuning](#transfer-with-text-and-visual-prompt-tuning)
-  - [Transfer with Feature Adapter](#transfer-with-feature-adapter)
-  - [Transfer with Other Methods](#transfer-with-other-methods)
-- [Vision-Language Model Knowledge Distillation Methods](#vision-language-model-knowledge-distillation-methods)
-  - [Knowledge Distillation for Object Detection](#knowledge-distillation-for-object-detection)
-  - [Knowledge Distillation for Semantic Segmentation](#knowledge-distillation-for-semantic-segmentation)
-
-## Datasets
-
-### Datasets for VLM Pre-training
-
-
-| Dataset                                             |  Year  |     Num of Image-Text Paris     |     Language     | Project |                                  
-|-----------------------------------------------------|:------:|:-------------------------------:|:----------------:|:------------:|
-|[SBU Caption](https://proceedings.neurips.cc/paper_files/paper/2011/file/5dd9db5e033da9c6fb5ba83c7a7ebea9-Paper.pdf)|2011|1M|English|[Project](https://www.cs.rice.edu/~vo9/sbucaptions/)|
-|[COCO Caption](https://arxiv.org/pdf/1504.00325v2.pdf)|2016|1.5M|English|[Project](https://github.com/tylin/coco-caption)|
-
-
-
-### Datasets for VLM Evaluation
-
-#### Image Classification
-
-| Dataset                                             |  Year  | Classes | Training | Testing |Evaluation Metric| Project|                                  
-|-----------------------------------------------------|:------:|:-------:|:--------:|:-------:|:------:|:-----------:|
-|MNIST|1998|10|60,000|10,000|Accuracy|[Project](http://yann.lecun.com/exdb/mnist/)|
-|Caltech-101|2004|102|3,060|6,085|Mean Per Class|[Project](https://data.caltech.edu/records/mzrjq-6wc02)|
-
-## Vision-Language Pre-training Methods
-
-### Pre-training with Contrastive Objective
-
-| Paper                                             |  Published in | Code/Project |                                  
-|---------------------------------------------------|:-------------:|:------------:|
-|[CLIP: Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020.pdf)|ICML 2021|[Code](https://github.com/openai/CLIP)|
-|[ALIGN: Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision](https://arxiv.org/pdf/2102.05918.pdf)|ICML 2021|-|
-
+- **A (phenomenon):** `hallucinat* OR factuality OR faithfulness OR confabulat*`
+- **B (model/modality):** `"large language model" OR LLM OR "vision-language model" OR VLM OR LVLM OR "multimodal large language model" OR MLLM OR video-language OR audio-language OR "speech language model" OR omni-modal`
+- **C (topic):** `detection OR evaluation OR benchmark OR mitigation OR cause OR mechanism`
 
