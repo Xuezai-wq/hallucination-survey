@@ -11,47 +11,47 @@ This repository accompanies the paper of the same name, a **structured narrative
 - [Files for the Revised Manuscript](#files-for-the-revised-manuscript)
 - [Corpus at a Glance](#corpus-at-a-glance)
 - [Paper List](#paper-list)
-- [Prior Surveys](#prior-surveys) (15)
-- [Introduction (Section 1)](#introduction-section-1) (5)
-- [Cognitive-Inspired Taxonomy (Section 3)](#cognitive-inspired-taxonomy-section-3) (6)
-- [Hallucinations Across Modalities (Section 4)](#hallucinations-across-modalities-section-4) (14)
-  - [LLMs](#llms) (7)
-  - [VLMs](#vlms) (1)
-  - [Video-Language Models](#video-language-models) (3)
-  - [Audio-Language Models](#audio-language-models) (1)
-  - [Omni-Modal Models](#omni-modal-models) (2)
-- [Hallucination Causes (Section 5)](#hallucination-causes-section-5) (16)
-  - [Causes: Data](#causes-data) (5)
-  - [Causes: Model](#causes-model) (1)
-  - [Causes: Training](#causes-training) (4)
-  - [Causes: Inference](#causes-inference) (6)
-- [Hallucination Detection (Section 6)](#hallucination-detection-section-6) (79)
-  - [Factuality Detection in LLMs](#factuality-detection-in-llms) (45)
-  - [Faithfulness Detection in LLMs](#faithfulness-detection-in-llms) (23)
-  - [Detection in VLMs](#detection-in-vlms) (5)
-  - [Detection in MLLMs](#detection-in-mllms) (6)
-- [Hallucination Benchmarks (Section 7)](#hallucination-benchmarks-section-7) (67)
-  - [Evaluation Benchmarks for LLMs](#evaluation-benchmarks-for-llms) (16)
-  - [Detection Benchmarks for LLMs](#detection-benchmarks-for-llms) (21)
-  - [Benchmarks for VLMs](#benchmarks-for-vlms) (10)
-  - [Benchmarks for MLLMs](#benchmarks-for-mllms) (13)
-  - [Sources of Reported Results](#sources-of-reported-results) (7)
-- [Hallucination Mitigation (Section 8)](#hallucination-mitigation-section-8) (72)
-  - [LLMs: Data](#llms-data) (6)
-  - [LLMs: Model](#llms-model) (6)
-  - [LLMs: Training](#llms-training) (8)
-  - [LLMs: Inference](#llms-inference) (15)
-  - [VLMs: Data](#vlms-data) (9)
-  - [VLMs: Model](#vlms-model) (4)
-  - [VLMs: Training](#vlms-training) (11)
-  - [VLMs: Inference](#vlms-inference) (13)
-- [Area-Specific Scenarios (Section 9)](#area-specific-scenarios-section-9) (11)
-  - [Healthcare](#healthcare) (7)
-  - [Law](#law) (1)
-  - [Finance](#finance) (1)
-  - [Mental Health and Psychiatry](#mental-health-and-psychiatry) (1)
-  - [Other Emerging Fields](#other-emerging-fields) (1)
-- [Open Challenges (Section 10)](#open-challenges-section-10) (9)
+- [Prior Surveys](#prior-surveys)
+- [Introduction](#introduction)
+- [Cognitive-Inspired Taxonomy](#cognitive-inspired-taxonomy)
+- [Hallucinations Across Modalities](#hallucinations-across-modalities)
+  - [LLMs](#llms)
+  - [VLMs](#vlms)
+  - [Video-Language Models](#video-language-models)
+  - [Audio-Language Models](#audio-language-models)
+  - [Omni-Modal Models](#omni-modal-models)
+- [Hallucination Causes](#hallucination-causes)
+  - [Causes: Data](#causes-data)
+  - [Causes: Model](#causes-model)
+  - [Causes: Training](#causes-training)
+  - [Causes: Inference](#causes-inference)
+- [Hallucination Detection](#hallucination-detection)
+  - [Factuality Detection in LLMs](#factuality-detection-in-llms)
+  - [Faithfulness Detection in LLMs](#faithfulness-detection-in-llms)
+  - [Detection in VLMs](#detection-in-vlms)
+  - [Detection in MLLMs](#detection-in-mllms)
+- [Hallucination Benchmarks](#hallucination-benchmarks)
+  - [Evaluation Benchmarks for LLMs](#evaluation-benchmarks-for-llms)
+  - [Detection Benchmarks for LLMs](#detection-benchmarks-for-llms)
+  - [Benchmarks for VLMs](#benchmarks-for-vlms)
+  - [Benchmarks for MLLMs](#benchmarks-for-mllms)
+  - [Sources of Reported Results](#sources-of-reported-results)
+- [Hallucination Mitigation](#hallucination-mitigation)
+  - [LLMs: Data](#llms-data)
+  - [LLMs: Model](#llms-model)
+  - [LLMs: Training](#llms-training)
+  - [LLMs: Inference](#llms-inference)
+  - [VLMs: Data](#vlms-data)
+  - [VLMs: Model](#vlms-model)
+  - [VLMs: Training](#vlms-training)
+  - [VLMs: Inference](#vlms-inference)
+- [Area-Specific Scenarios](#area-specific-scenarios)
+  - [Healthcare](#healthcare)
+  - [Law](#law)
+  - [Finance](#finance)
+  - [Mental Health and Psychiatry](#mental-health-and-psychiatry)
+  - [Other Emerging Fields](#other-emerging-fields)
+- [Open Challenges](#open-challenges)
 
 ## Files for the Revised Manuscript
 
@@ -108,7 +108,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models**  
   *Zhang et al.* Computational Linguistics 2025. [[paper]](https://aclanthology.org/2025.cl-4.9/)
 
-## Introduction (Section 1)
+## Introduction
 
 - **Knowledge Injection to Counter Large Language Model (LLM) Hallucination**  
   *Martino et al.* ESWC 2023. [[paper]](https://link.springer.com/10.1007/978-3-031-43458-7_34)
@@ -121,7 +121,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Investigating VLM Hallucination from a Cognitive Psychology Perspective: A First Step toward Interpretation with Intriguing Observations**  
   *Liu et al.* CVPR 2026. [[paper]](https://arxiv.org/abs/2507.03123)
 
-## Cognitive-Inspired Taxonomy (Section 3)
+## Cognitive-Inspired Taxonomy
 
 - **ClashEval: Quantifying the Tug-of-War Between an LLM’s Internal Prior and External Evidence**  
   *Wu et al.* NeurIPS 2024. [[paper]](https://arxiv.org/abs/2404.10198)
@@ -136,7 +136,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Have the VLMs Lost Confidence? A Study of Sycophancy in VLMs**  
   *Li et al.* ICLR 2025. [[paper]](https://arxiv.org/abs/2410.11302)
 
-## Hallucinations Across Modalities (Section 4)
+## Hallucinations Across Modalities
 
 ### LLMs
 
@@ -181,7 +181,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **When Eyes and Ears Disagree: Can MLLMs Discern Audio-Visual Confusion?**  
   *Ye et al.* AAAI 2026. [[paper]](https://arxiv.org/abs/2511.10059)
 
-## Hallucination Causes (Section 5)
+## Hallucination Causes
 
 ### Causes: Data
 
@@ -227,7 +227,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Reducing Hallucinations in Large Vision-Language Models via Latent Space Steering**  
   *Liu et al.* ICLR 2025. [[paper]](https://arxiv.org/abs/2410.15778)
 
-## Hallucination Detection (Section 6)
+## Hallucination Detection
 
 ### Factuality Detection in LLMs
 
@@ -399,7 +399,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **MESH-Understanding Videos Like Human: Measuring Hallucinations in Large Video Models**  
   *Yang et al.* ACM MM 2025. [[paper]](https://arxiv.org/abs/2509.08538)
 
-## Hallucination Benchmarks (Section 7)
+## Hallucination Benchmarks
 
 ### Evaluation Benchmarks for LLMs
 
@@ -550,7 +550,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding**  
   *Wu et al.* CVPR 2026. [[paper]](https://arxiv.org/abs/2512.04643)
 
-## Hallucination Mitigation (Section 8)
+## Hallucination Mitigation
 
 ### LLMs: Data
 
@@ -720,7 +720,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Mitigating Object Hallucinations in Large Vision-Language Models with Assembly of Global and Local Attention**  
   *An et al.* CVPR 2025. [[paper]](https://arxiv.org/abs/2406.12718)
 
-## Area-Specific Scenarios (Section 9)
+## Area-Specific Scenarios
 
 ### Healthcare
 
@@ -759,7 +759,7 @@ The sections below follow the structure of the paper. They list the 279 core pri
 - **Do More Details Always Introduce More Hallucinations in LVLM-based Image Captioning?**  
   *Feng et al.* arXiv 2024. [[paper]](https://arxiv.org/abs/2406.12663)
 
-## Open Challenges (Section 10)
+## Open Challenges
 
 - **Plausible May Not Be Faithful: Probing Object Hallucination in Vision-Language Pre-training**  
   *Dai et al.* EACL 2023. [[paper]](https://aclanthology.org/2023.eacl-main.156/)
