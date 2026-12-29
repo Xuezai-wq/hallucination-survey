@@ -10,6 +10,7 @@ This repository accompanies the paper of the same name, a **structured narrative
 
 - [Files for the Revised Manuscript](#files-for-the-revised-manuscript)
 - [Corpus at a Glance](#corpus-at-a-glance)
+- [Citation](#citation)
 - [Paper List](#paper-list)
 - [Prior Surveys](#prior-surveys)
 - [Introduction](#introduction)
@@ -70,6 +71,21 @@ This repository accompanies the paper of the same name, a **structured narrative
 | **Total** | **506** |
 
 Core studies by richest input modality: 170 text, 79 image, 18 video, 6 audio, 6 omni-modal.
+
+## Citation
+
+If you find this survey useful, please cite our [preprint](https://dx.doi.org/10.2139/ssrn.5731427):
+
+```bibtex
+@article{xia2025rethinking,
+  title   = {Rethinking Hallucinations in {LLMs}, {VLMs}, and {MLLMs}: A Cognitive-Inspired Taxonomy and Survey},
+  author  = {Xia, Shao-Jun and Jiang, Yifan and Chen, Xiaoyang and He, Yizhuo and Li, Zitong and Wan, Zhongwei and Sun, Anlan and Zheng, Hao and Pujara, Jay},
+  journal = {SSRN Electronic Journal},
+  year    = {2025},
+  doi     = {10.2139/ssrn.5731427},
+  url     = {https://ssrn.com/abstract=5731427}
+}
+```
 
 ## Paper List
 
